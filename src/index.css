@@ -1,0 +1,56 @@
+body {
+  background-color: #f5f7fb;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.dashboard-shell {
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 260px;
+  min-height: 100vh;
+}
+
+.main-content {
+  min-width: 0;
+}
+
+.custom-nav-link {
+  border-radius: 10px;
+  transition: 0.2s ease;
+}
+
+.custom-nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.custom-nav-link.active {
+  background-color: rgba(255, 255, 255, 0.16);
+  font-weight: 600;
+}
+
+.dashboard-card {
+  border-radius: 16px;
+}
+
+.custom-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  padding: 16px;
+}
+
+.custom-modal-box {
+  background: white;
+  width: 100%;
+  max-width: 430px;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
