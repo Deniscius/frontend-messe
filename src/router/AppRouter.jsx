@@ -1,9 +1,6 @@
-import { Routes, Route, Navigate } from "react-router-dom";
-import PublicLayout from "../layouts/PublicLayout";
-import DashboardLayout from "../layouts/DashboardLayout";
-import HomePage from "../pages/public/HomePage";
-import DashboardPage from "../pages/dashboard/DashboardPage";
-import LocalitePage from "../pages/dashboard/localite/LocalitePage";
+import TypeDemandePage from "../pages/dashboard/typeDemande/TypeDemandePage";
+import ForfaitTarifPage from "../pages/dashboard/forfaitTarif/ForfaitTarifPage";
+import HorairePage from "../pages/dashboard/horaire/HorairePage";
 
 export default function AppRouter() {
   return (
@@ -15,6 +12,10 @@ export default function AppRouter() {
       <Route element={<DashboardLayout />}>
         <Route path="/dashboard" element={<DashboardPage />} />
         <Route path="/dashboard/localites" element={<LocalitePage />} />
+        <Route path="/dashboard/paroisses" element={<ParoissePage />} />
+        <Route path="/dashboard/type-demandes" element={<TypeDemandePage />} />
+        <Route path="/dashboard/forfaits" element={<ForfaitTarifPage />} />
+        <Route path="/dashboard/horaires" element={<HorairePage />} />
       </Route>
 
       <Route path="*" element={<Navigate to="/" replace />} />

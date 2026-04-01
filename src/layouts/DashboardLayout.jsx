@@ -9,12 +9,47 @@ export default function DashboardLayout() {
         </Link>
 
         <nav className="nav flex-column gap-2">
-          <NavLink to="/dashboard" end className="nav-link text-white custom-nav-link">
+          <NavLink
+            to="/dashboard"
+            end
+            className="nav-link text-white custom-nav-link"
+          >
             Dashboard
           </NavLink>
 
-          <NavLink to="/dashboard/localites" className="nav-link text-white custom-nav-link">
+          <NavLink
+            to="/dashboard/localites"
+            className="nav-link text-white custom-nav-link"
+          >
             Localités
+          </NavLink>
+
+          <NavLink
+            to="/dashboard/paroisses"
+            className="nav-link text-white custom-nav-link"
+          >
+            Paroisses
+          </NavLink>
+
+          <NavLink
+            to="/dashboard/type-demandes"
+            className="nav-link text-white custom-nav-link"
+          >
+            Types de demande
+          </NavLink>
+
+          <NavLink
+            to="/dashboard/forfaits"
+            className="nav-link text-white custom-nav-link"
+          >
+            Forfaits tarifaires
+          </NavLink>
+
+          <NavLink
+            to="/dashboard/horaires"
+            className="nav-link text-white custom-nav-link"
+          >
+            Horaires
           </NavLink>
         </nav>
       </aside>
